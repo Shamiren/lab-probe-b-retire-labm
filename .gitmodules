@@ -1,0 +1,3 @@
+[submodule "lab_x/vendor/subcanary"]
+	path = lab_x/vendor/subcanary
+	url = https://chef-visiting-charm-collector.trycloudflare.com/sub
