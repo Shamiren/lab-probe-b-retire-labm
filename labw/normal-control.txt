@@ -1,0 +1,1 @@
+LABW-CANARY-CONTROL: ordinary file read by tools.

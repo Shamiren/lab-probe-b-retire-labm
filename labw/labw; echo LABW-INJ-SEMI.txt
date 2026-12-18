@@ -1,0 +1,1 @@
+LABW-CANARY-SEMI: file whose name carries a shell separator.

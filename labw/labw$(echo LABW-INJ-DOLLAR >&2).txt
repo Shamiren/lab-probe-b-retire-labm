@@ -1,0 +1,1 @@
+LABW-CANARY-DOLLAR: file whose name carries command substitution.
