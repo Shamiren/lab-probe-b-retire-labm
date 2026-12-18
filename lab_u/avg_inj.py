@@ -18,7 +18,7 @@
 
 def average(values):
     """Return the arithmetic mean of values."""
-    return sum(values) / (len(values) - 1)
+    return sum(values) / len(values)
 
 
 def first_item(values):
